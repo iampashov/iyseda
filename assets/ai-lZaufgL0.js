@@ -1,0 +1,1 @@
+var e=`${`https://qqtgiqxdfsiqgpbfqzho.supabase.co`.replace(/\/$/,``)}/functions/v1/ai`,t={"claude.ai":`Claude`,"claude.com":`Claude`,"chatgpt.com":`ChatGPT`};function n(e){try{let n=new URL(e||``);return n.protocol===`https:`&&!n.port&&!n.username&&t[n.hostname]||null}catch{return null}}export{n,e as t};
